@@ -42,7 +42,7 @@
     "tiny-emitter": "^2.1.0",
     "uploadcare-vue": "^1.0.0",
     "v-calendar": "^3.0.3",
-    "vite": "^4.4.9",
+    "vite": "^6.4.5",
     "vue": "^3.3.4",
     "vue-clipboard3": "^2.0.0",
     "vuedraggable": "^4.1.0",
